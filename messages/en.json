@@ -1,0 +1,20 @@
+{
+  "Index": {
+    "title": "DevAgent, the AI software engineer",
+    "description": "Crush your backlog with your personal AI engineering team.",
+    "startBuilding": "Start building",
+    "deployAgent": "Deploy Agent"
+  },
+  "Auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "welcomeBack": "Welcome Back",
+    "requestAccess": "Request Access"
+  },
+  "Navbar": {
+    "capabilities": "Capabilities",
+    "docs": "Docs",
+    "pricing": "Pricing",
+    "intel": "Intel"
+  }
+}

@@ -1,0 +1,15 @@
+export const siteRoutes = {
+  home: (locale: string) => `/${locale}`,
+  features: (locale: string) => `/${locale}/features`,
+  docs: (locale: string) => `/${locale}/docs`,
+  pricing: (locale: string) => `/${locale}/pricing`,
+  blog: (locale: string) => `/${locale}/blog`,
+  security: (locale: string) => `/${locale}/security`,
+  status: (locale: string) => `/${locale}/status`,
+  about: (locale: string) => `/${locale}/about`,
+  login: (locale: string) => `/${locale}/login`,
+  signup: (locale: string) => `/${locale}/signup`,
+  privacy: (locale: string) => `/${locale}/legal/privacy`,
+  terms: (locale: string) => `/${locale}/legal/terms`,
+  cookies: (locale: string) => `/${locale}/legal/cookies`,
+} as const;
